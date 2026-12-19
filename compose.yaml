@@ -129,7 +129,7 @@ services:
   # Transaction pooling: many worker connections share a few server connections. 1.21+ tracks
   # protocol-level prepared statements, so pgx's statement cache works through it.
   pgbouncer:
-    image: edoburu/pgbouncer:v1.24.1-p1
+    image: edoburu/pgbouncer:v1.26.1-p1
     environment:
       DB_HOST: db
       DB_USER: ${POSTGRES_USER}
